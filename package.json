@@ -1,0 +1,23 @@
+{
+  "name": "cloudbase-text-to-image",
+  "version": "1.0.0",
+  "description": "使用 @cloudbase/node-sdk 调用混元文生图模型的示例",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "gen": "node index.js"
+  },
+  "keywords": [
+    "cloudbase",
+    "text-to-image",
+    "hunyuan",
+    "ai"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@cloudbase/node-sdk": "^3.18.3",
+    "dotenv": "^16.4.5",
+    "ws": "^8.21.0"
+  }
+}
